@@ -25,5 +25,5 @@ jobs:
           docker build --tag ghcr.io/jny-gk/pet-clinic:latest -f Dockerfile .
           # For multi-arch builds, you can use the following command instead of the above docker build command:
           # docker buildx build --platform linux/amd64,linux/arm64 -t ghcr.io/jny-gk/petclinic:latest --push .
-          docker login --username jny-gk--password $GITHUB_ACCESSTOKEN ghcr.io
+          docker login --username jny-gk --password $GITHUB_ACCESSTOKEN ghcr.io
           docker push ghcr.io/jny-gk/pet-clinic:latest
